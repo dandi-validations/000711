@@ -1,0 +1,14 @@
+--- Validation Summary ---
+Total issues: 36025
+By severity:
+  ERROR: 2112
+  WARNING: 27898
+  INFO: 6015
+By validator:
+  nwbinspector: 27898
+  dandi: 6015
+  pynwb: 2112
+By standard:
+  N/A: 27898
+  DANDI-LAYOUT: 6015
+  NWB: 2112
